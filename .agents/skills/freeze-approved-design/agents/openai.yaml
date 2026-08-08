@@ -2,3 +2,5 @@ interface:
   display_name: "Freeze Approved Design"
   short_description: "Record a human-approved design direction"
   default_prompt: "Use $freeze-approved-design to record the human-approved design direction and freeze its evidence."
+policy:
+  allow_implicit_invocation: false

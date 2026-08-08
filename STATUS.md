@@ -17,7 +17,9 @@ Dernière mise à jour : 8 août 2026
 - arborescence d'artefacts versionnée ;
 - recherche web Codex en mode `live` ;
 - sandbox `workspace-write`, réseau des commandes désactivé et approbation `on-request` ;
-- hook `PreToolUse` testé pour les protections déterministes principales.
+- hook `PreToolUse` testé pour les protections de branche, secrets, fichiers réellement stagés et gate design ;
+- CI déclenchée sur les pull requests et les push vers `main` ou `work/**` ;
+- skills de gel du design et de préparation de preview limités à l'invocation explicite.
 
 ## Limites connues
 
@@ -30,4 +32,4 @@ Dernière mise à jour : 8 août 2026
 
 ## Prochaine action unique
 
-Ouvrir une nouvelle session Codex, approuver le hook projet via `/hooks`, puis vérifier la découverte des quatorze agents et skills sans initialiser de site client.
+Faire examiner le nouveau commit par la CI et la revue GitHub indépendante ; après validation finale seulement, examiner puis approuver le hook projet via `/hooks` dans une nouvelle session Codex.

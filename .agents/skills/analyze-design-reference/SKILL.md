@@ -1,13 +1,13 @@
 ---
 name: analyze-design-reference
-description: Analyser une ou plusieurs références visuelles autorisées pour en extraire principes, motifs et risques de copie. Utiliser lorsqu'une URL, capture ou référence est fournie ; ne jamais reproduire une identité, une maquette ou un site.
+description: Analyser une ou plusieurs références visuelles autorisées comme sources de vérité concrètes pour une adaptation structurelle fidèle. Utiliser lorsqu'une URL, capture ou référence doit contraindre le design sans reproduire son identité propre.
 ---
 
 # Analyser une référence design
 
 ## Déclenchement
 
-Utiliser `reference_design_analyst` pour une analyse bornée, indépendamment des écritures applicatives.
+Utiliser `reference_design_analyst` pour une analyse bornée qui prépare une adaptation structurelle fidèle, indépendamment des écritures applicatives.
 
 ## Entrées obligatoires
 
@@ -20,23 +20,23 @@ Fichiers fournis, URLs nommées et documentation publique associée. Respecter d
 ## Étapes
 
 1. Identifier provenance, contexte, viewport et limites.
-2. Observer structure, rythme, typographie, couleur, interaction et hiérarchie.
-3. Séparer principes transférables et éléments distinctifs à ne pas copier.
-4. Comparer les références selon des critères communs.
-5. Formuler des enseignements, pas une direction finale.
+2. Relever précisément grille, proportions, hiérarchie, rythme des espacements, organisation des sections, ratios d'images, interactions, responsive et niveau de finition.
+3. Traduire ces observations en contraintes structurelles vérifiables, suffisamment concrètes pour éviter qu'une nouvelle direction artistique soit inventée sans raison.
+4. Séparer cette structure transférable de l'identité propre : logo, marque, textes propriétaires, assets sans droit et code source propriétaire.
+5. Comparer les références selon des critères communs et signaler toute fidélité qui créerait une confusion avec l'original.
 
 ## Livrables
 
-Rapport sourcé dans `artifacts/design/references/`, avec risques et inconnues.
+Rapport sourcé dans `artifacts/design/references/`, avec contraintes structurelles, éléments interdits, risques et inconnues.
 
 ## Réussite
 
-Le rapport permet au designer de décider sans avoir besoin de reproduire la référence.
+Le rapport permet une forte inspiration structurelle, traçable et vérifiable, sans reproduire l'identité propre de la référence.
 
 ## Interdictions
 
-Ne pas copier assets, texte, marque, mise en page distinctive ou code ; ne pas modifier `DESIGN.md` ou l'application.
+Ne pas copier logo, marque, textes propriétaires, photographies ou illustrations sans droit, ni code source propriétaire. Ne pas produire d'imitation destinée à faire croire au site original ni de clone pixel-perfect d'une identité distinctive créant une confusion. Ne pas modifier `DESIGN.md` ou l'application.
 
 ## Arrêt
 
-S'arrêter si la référence manque, n'est pas accessible ou si la demande exige une copie.
+S'arrêter si la référence manque, n'est pas accessible, si les droits d'usage sont ambigus ou si la fidélité demandée impose une copie interdite ou trompeuse.
