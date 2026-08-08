@@ -1,0 +1,4 @@
+interface:
+  display_name: "Run Visual Fidelity Loop"
+  short_description: "Compare implementation with approved design"
+  default_prompt: "Use $run-visual-fidelity-loop to compare implementation captures with the approved design."

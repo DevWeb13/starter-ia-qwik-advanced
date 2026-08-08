@@ -1,40 +1,33 @@
 # État du projet
 
-Dernière vérification : 1er août 2026
+Dernière mise à jour : 8 août 2026
 
 ## État actuel
 
-- Fondation Qwik Core : prête.
-- Initialisation métier : non commencée.
-- Branche de référence du template : `main` après fusion de la première PR.
-- Déploiement : non configuré.
+- Fondation Qwik Core : conservée.
+- Fondation Codex Advanced : structurée sur `work/01-advanced-foundation`.
+- Projet client : aucun ; `DESIGN_STATUS=PENDING` est intentionnel.
+- Déploiement et MCP : non configurés.
 
 ## Ce qui existe réellement
 
-- application Qwik City stable ;
-- sortie statique ;
-- TypeScript strict ;
-- Vitest et Playwright ;
-- CI GitHub Actions ;
-- configuration Codex prudente ;
-- documents Core et procédure d'initialisation.
+- quatorze agents projet dans `.codex/agents/` ;
+- quatorze skills spécialisés dans `.agents/skills/` ;
+- documents Advanced `DESIGN.md`, `CONTENT.md`, `SEO.md` et `LAUNCH.md` ;
+- arborescence d'artefacts versionnée ;
+- recherche web Codex en mode `live` ;
+- sandbox `workspace-write`, réseau des commandes désactivé et approbation `on-request` ;
+- hook `PreToolUse` testé pour les protections déterministes principales.
 
-## Ce qui n'existe pas
+## Limites connues
 
-- fonctionnalités métier ;
-- compte utilisateur ;
-- base de données ;
-- paiement ;
-- API OpenAI ;
-- agents Codex personnalisés ;
-- skills, rules, hooks ou MCP actifs ;
-- projet Vercel.
-
-## Problèmes connus
-
-- `PROJECT.md` contient encore des marqueurs d'initialisation.
-- L'origine statique utilise `https://example.com` tant que `SITE_ORIGIN` n'est pas défini.
+- les hooks projet doivent être examinés et approuvés avec `/hooks` dans une nouvelle session Codex ;
+- les hooks sont des garde-fous, pas une frontière de sécurité absolue ;
+- les restrictions fines par chemin des agents écrivains reposent sur leurs instructions ; les rôles strictement read-only utilisent le sandbox `read-only` ;
+- les profils de permissions fins sont encore bêta et incompatibles avec la configuration `sandbox_mode` conservée ;
+- le réseau persistant des commandes reste désactivé par politique d'environnement ; une élévation ponctuelle reste nécessaire pour les téléchargements ;
+- les workflows métier détaillés seront complétés dans les branches suivantes.
 
 ## Prochaine action unique
 
-Appliquer `prompts/INITIALIZE.md` à partir de la description réelle du projet, puis remplacer cette section par la première mission limitée.
+Ouvrir une nouvelle session Codex, approuver le hook projet via `/hooks`, puis vérifier la découverte des quatorze agents et skills sans initialiser de site client.

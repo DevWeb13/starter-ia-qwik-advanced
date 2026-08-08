@@ -1,0 +1,4 @@
+interface:
+  display_name: "Define SEO and Conversion"
+  short_description: "Define SEO and conversion strategy"
+  default_prompt: "Use $define-seo-and-conversion-strategy to prepare the SEO and conversion strategy from approved research."

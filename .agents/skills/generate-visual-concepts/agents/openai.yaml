@@ -1,0 +1,4 @@
+interface:
+  display_name: "Generate Visual Concepts"
+  short_description: "Generate reviewable visual directions"
+  default_prompt: "Use $generate-visual-concepts to create distinct visual directions for human review."

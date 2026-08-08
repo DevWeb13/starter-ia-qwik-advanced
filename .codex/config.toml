@@ -1,8 +1,17 @@
 approval_policy = "on-request"
 sandbox_mode = "workspace-write"
+web_search = "live"
 
 [sandbox_workspace_write]
 network_access = false
 
+[shell_environment_policy]
+inherit = "core"
+ignore_default_excludes = false
+
+[features]
+hooks = true
+
 [agents]
+enabled = true
 max_concurrent_threads_per_session = 2

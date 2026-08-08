@@ -1,0 +1,4 @@
+interface:
+  display_name: "Measure Post-launch Impact"
+  short_description: "Measure outcomes after an approved launch"
+  default_prompt: "Use $measure-post-launch-impact to measure post-launch results against the approved baseline."

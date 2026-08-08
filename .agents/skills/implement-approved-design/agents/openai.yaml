@@ -1,0 +1,4 @@
+interface:
+  display_name: "Implement Approved Design"
+  short_description: "Implement only a human-approved design"
+  default_prompt: "Use $implement-approved-design to implement the approved design within the technical plan."

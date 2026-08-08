@@ -1,0 +1,4 @@
+interface:
+  display_name: "Analyze Design Reference"
+  short_description: "Analyze visual references without copying"
+  default_prompt: "Use $analyze-design-reference to analyze the supplied visual references and extract reusable principles."

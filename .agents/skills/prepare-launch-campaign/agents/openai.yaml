@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prepare Launch Campaign"
+  short_description: "Prepare launch messaging and campaign assets"
+  default_prompt: "Use $prepare-launch-campaign to prepare the approved launch campaign without publishing it."

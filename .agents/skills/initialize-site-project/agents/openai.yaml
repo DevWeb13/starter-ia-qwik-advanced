@@ -1,0 +1,4 @@
+interface:
+  display_name: "Initialize Site Project"
+  short_description: "Initialize a client site project safely"
+  default_prompt: "Use $initialize-site-project to initialize this template from the approved client brief."
