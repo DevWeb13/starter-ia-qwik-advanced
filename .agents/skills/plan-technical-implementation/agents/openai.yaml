@@ -1,0 +1,4 @@
+interface:
+  display_name: "Plan Technical Implementation"
+  short_description: "Plan implementation from approved inputs"
+  default_prompt: "Use $plan-technical-implementation to create a technical plan from the approved design."

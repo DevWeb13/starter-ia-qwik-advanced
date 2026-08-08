@@ -1,0 +1,4 @@
+interface:
+  display_name: "Define UX and Content"
+  short_description: "Define UX and content architecture"
+  default_prompt: "Use $define-ux-and-content-architecture to define the user journeys and content structure."

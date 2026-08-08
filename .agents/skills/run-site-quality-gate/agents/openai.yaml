@@ -1,0 +1,4 @@
+interface:
+  display_name: "Run Site Quality Gate"
+  short_description: "Run focused quality and security gates"
+  default_prompt: "Use $run-site-quality-gate to verify the site against its documented quality criteria."

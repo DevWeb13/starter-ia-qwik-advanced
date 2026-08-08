@@ -1,0 +1,18 @@
+{
+  "description": "Deterministic guardrails for Starter IA Qwik Advanced.",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "^(Bash|apply_patch)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/usr/bin/env node \"$(git rev-parse --show-toplevel)/.codex/hooks/policy.mjs\"",
+            "timeout": 10,
+            "statusMessage": "Checking repository policy"
+          }
+        ]
+      }
+    ]
+  }
+}

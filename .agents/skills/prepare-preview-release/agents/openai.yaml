@@ -1,0 +1,6 @@
+interface:
+  display_name: "Prepare Preview Release"
+  short_description: "Prepare a reviewable preview release"
+  default_prompt: "Use $prepare-preview-release to prepare a non-production preview release for human validation."
+policy:
+  allow_implicit_invocation: false

@@ -1,22 +1,15 @@
-# Initialiser ce dépôt
+# Initialiser un futur site client
 
-Utilise la description de projet fournie par l'utilisateur comme source principale, puis initialise ce template sans développer encore le produit complet.
+Ce fichier reste un point d'entrée lisible pour les utilisateurs du Core. Dans Starter IA Qwik Advanced, le workflow officiel du dépôt est le skill `$initialize-site-project` situé dans `.agents/skills/initialize-site-project/`.
 
 ## Procédure
 
-1. Lis `AGENTS.md`, `PROJECT.md`, `STATUS.md`, `QUALITY.md`, `README.md` et inspecte la fondation Qwik.
-2. Extrais uniquement les faits fournis : problème, utilisateurs, résultat, contraintes, fonctionnalités essentielles et non-objectifs.
-3. Lorsque des détails secondaires manquent, formule des hypothèses explicites et réversibles. Pose une question seulement si une décision importante ne peut pas être prise sans inventer.
-4. Remplace tous les marqueurs `[[...]]` dans `PROJECT.md` et passe l'état à `INITIALIZED`.
-5. Mets `STATUS.md` à jour avec l'état réellement vérifié, les incertitudes et une seule prochaine action.
-6. Adapte `QUALITY.md` uniquement lorsque le projet impose des contrôles supplémentaires. Ne retire jamais les exigences de sécurité, TypeScript, build, accessibilité et tests.
-7. Mets à jour le nom, la description et les métadonnées génériques de l'application sans ajouter de dépendance.
-8. Crée `prompts/FIRST-MISSION.md` avec une mission petite, vérifiable et directement liée au premier résultat utile.
-9. Ne crée pas encore `DECISIONS.md`, `ROADMAP.md`, `ARCHITECTURE.md`, `DESIGN.md`, d'agent personnalisé, de skill, de rule, de hook ou de MCP sauf nécessité démontrée et demande explicite.
-10. N'ajoute ni authentification, ni base de données, ni paiement, ni API, ni service distant par réflexe.
-11. Exécute les contrôles disponibles. Pour toute commande nécessitant le réseau, demande l'autorisation temporaire appropriée au lieu d'activer durablement le réseau dans `.codex/config.toml`.
-12. Termine par un rapport indiquant les faits utilisés, les hypothèses, les fichiers modifiés, les contrôles et la première mission proposée.
+1. Exiger un brief client réel et identifier les faits, inconnues et décisions humaines nécessaires.
+2. Invoquer `$initialize-site-project` ; ne recopier ici ni son workflow ni ses livrables.
+3. Ne pas transformer `PROJECT.md` en projet client sans demande d'initialisation explicite.
+4. Ne développer aucune fonctionnalité pendant l'initialisation.
+5. Conserver `DESIGN_STATUS=PENDING` jusqu'à une validation humaine ultérieure.
 
-## Critère de sortie
+## Arrêt
 
-L'initialisation est réussie lorsque le dépôt ne contient plus aucun marqueur `[[...]]`, que les documents décrivent un projet précis et cohérent, et qu'une première mission limitée peut être lancée sans refaire le cadrage.
+S'arrêter si le brief ne permet pas d'identifier le produit, les utilisateurs, le résultat attendu ou les contraintes critiques. Aucun site fictif ne doit être inventé pour remplir le template.

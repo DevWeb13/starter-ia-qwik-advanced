@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Business and Sources"
+  short_description: "Research a business with traceable sources"
+  default_prompt: "Use $research-business-and-sources to research the approved business brief and record sources."

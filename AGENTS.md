@@ -9,23 +9,44 @@ Avant toute modification, lire dans cet ordre :
 3. `QUALITY.md` ;
 4. le brief ou le prompt courant.
 
-Si `PROJECT.md` indique que le projet n'est pas initialisé, appliquer `prompts/INITIALIZE.md` avant toute fonctionnalité métier.
+Pour initialiser un futur site client, utiliser le skill `initialize-site-project`. La fondation Advanced décrite par `PROJECT.md` est déjà initialisée et ne doit jamais être remplacée par un faux projet client sans brief explicite.
 
 ## Travail et Git
 
-- Ne jamais modifier directement `main` ou `master`.
-- Utiliser une branche dédiée par mission.
+- Ne jamais modifier directement `main` ou `master` ; utiliser une branche dédiée.
 - Préserver les changements utilisateur hors périmètre.
-- Un seul agent écrit dans les fichiers, Git ou les services externes.
+- Un seul agent écrit dans un même périmètre à la fois.
+- `frontend_builder` est l'unique propriétaire possible du code applicatif.
 - Ne jamais pousser, publier, déployer, fusionner ou supprimer sans autorisation humaine explicite.
 - Ne jamais lire, afficher, transmettre ou committer un secret.
+- Stager des fichiers explicites ; ne pas utiliser `git add .` ou `git add -A`.
+
+## Design gate
+
+- Toute implémentation visuelle exige la ligne exacte `DESIGN_STATUS=APPROVED` dans `DESIGN.md`.
+- `APPROVED` résulte uniquement d'une validation humaine explicite.
+- `visual_designer` ne peut jamais approuver son propre travail.
+- Une modification substantielle de la direction approuvée remet le statut à `PENDING`.
+
+## Orchestration
+
+- N'activer que les agents nécessaires à la mission.
+- Réserver la parallélisation aux travaux indépendants, surtout en lecture : recherche métier, SEO/contenu et références design.
+- Enchaîner ensuite : UX → design → validation humaine → architecture → développement.
+- Après développement, les revues visuelle, qualité, SEO et sécurité peuvent être indépendantes ; `frontend_builder` applique ensuite les corrections.
+- Préparer la preview, la validation humaine, le marketing puis la mesure dans cet ordre.
+- Ne jamais faire modifier simultanément les mêmes fichiers applicatifs par plusieurs agents.
+
+## Périmètres
+
+Les fichiers `.codex/agents/*.toml` définissent les entrées, sorties, écritures autorisées et limites de chaque rôle. Les agents read-only utilisent `sandbox_mode = "read-only"`. Les autres restent bornés à leurs livrables documentaires ou artefacts ; seul `frontend_builder` touche à l'application.
 
 ## Proportionnalité
 
 - Réaliser la plus petite modification complète répondant au besoin.
-- Ne pas ajouter de dépendance, service distant, authentification, base de données ou abstraction sans justification vérifiable.
-- Ne pas créer les éléments Advanced (`.codex/agents`, `.agents/skills`, rules, hooks ou MCP) pendant une mission Core, sauf demande explicite et motivée.
-- Poser une question uniquement lorsqu'une information manque réellement pour poursuivre sans inventer une décision importante.
+- Ne pas ajouter dépendance, service distant, authentification, base de données, MCP ou abstraction sans justification vérifiable.
+- Pour Supabase ou une base de données, produire uniquement des scripts SQL et ne jamais les exécuter.
+- Poser une question uniquement lorsqu'une décision importante ne peut pas être prise sans invention.
 
 ## Contrôles
 
@@ -47,14 +68,8 @@ git diff --check
 git status --short
 ```
 
-Ne jamais annoncer une réussite sans preuve issue des contrôles exécutés. En cas d'impossibilité d'exécuter un contrôle, l'indiquer clairement.
+Ne jamais annoncer une réussite sans preuve. Indiquer clairement tout contrôle non exécuté.
 
 ## Rapport final
 
-Résumer :
-
-- les fichiers modifiés ;
-- les décisions prises et hypothèses visibles ;
-- les contrôles exécutés et leurs résultats ;
-- les limites ou problèmes restants ;
-- l'action humaine éventuellement nécessaire.
+Résumer les fichiers modifiés, décisions et hypothèses, contrôles exacts, limites restantes, action humaine nécessaire, branche et commits. Confirmer séparément l'absence de PR, fusion et production.

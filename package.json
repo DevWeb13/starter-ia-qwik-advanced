@@ -1,6 +1,6 @@
 {
-  "name": "starter-ia-qwik",
-  "description": "Template Qwik prêt pour Codex avec initialisation guidée.",
+  "name": "starter-ia-qwik-advanced",
+  "description": "Fondation Qwik et Codex pour orchestrer des sites avec validations humaines.",
   "private": true,
   "type": "module",
   "packageManager": "pnpm@11.4.0",

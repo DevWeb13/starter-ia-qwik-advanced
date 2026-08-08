@@ -5,6 +5,7 @@ on:
   push:
     branches:
       - main
+      - "work/**"
 
 permissions:
   contents: read
@@ -34,20 +35,8 @@ jobs:
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
 
-      - name: Check formatting
-        run: pnpm format:check
-
-      - name: Lint
-        run: pnpm lint
-
-      - name: Typecheck
-        run: pnpm typecheck
-
-      - name: Unit tests
-        run: pnpm test:unit
-
-      - name: Build
-        run: pnpm build
+      - name: Quality checks
+        run: pnpm check
 
       - name: Install Chromium
         run: pnpm exec playwright install --with-deps chromium
